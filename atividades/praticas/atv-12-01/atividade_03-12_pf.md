@@ -9,7 +9,7 @@
         <td><b>Professor:</b> Me. Lucas Mendes</td>
         <td><b>Disciplina:</b> Programação Web II</td>
         <td><b>Turma:</b> S4<br>
-            <b>Data:</b> 01/12/2026
+            <b>Data:</b> 03/12/2026
         </td>
     </tr>
     <tr>
